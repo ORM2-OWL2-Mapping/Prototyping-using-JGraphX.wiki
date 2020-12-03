@@ -1,0 +1,1 @@
+[JGraphX (JGraph 6) User Manual](https://jgraph.github.io/mxgraph/docs/manual_javavis.html)
